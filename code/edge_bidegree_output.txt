@@ -1,0 +1,60 @@
+==============================================================================
+random rational traceless u, v (seed 20261014)
+Delta: pure s^a and t^b coefficients vanish: True
+Delta_(1,1) == u o v: True
+Delta_(2,1) == (u o (u o v) + (u o u) o v)/4: True
+Delta_(1,2) == (v o (u o v) + (v o v) o u)/4: True
+a_(2,1) == T(u o u, v)/6 == d_N(u,u,v)/2: True   value -647/54
+x_(2,1) == Pi_V Delta_(2,1), nonzero: True True
+U == (M M^*)^{-1/2} M through the truncation: True
+U^* U == I through the truncation: True
+U e == e: True
+xi_(1,1) == [L_u, L_v]/2: True
+xi_(2,1) == 0, xi_(1,2) == 0: True True
+xi has no pure terms: True
+unit dilation factor: (1,1) agrees with jet edge: True;  jet edge (2,1),(1,2) zero: True;  Gamma_c (2,1) zero: False, (1,2) zero: False
+unit shape    factor: (1,1) agrees with jet edge: True;  jet edge (2,1),(1,2) zero: True;  Gamma_c (2,1) zero: False, (1,2) zero: False
+unit compact  factor: (1,1) agrees with jet edge: True;  jet edge (2,1),(1,2) zero: True;  Gamma_c (2,1) zero: True, (1,2) zero: True
+dilation (2,1) == T(u o u, v)/6 * I: True
+shape    (2,1) == 2 L_{x_(2,1)} == (1/2) L_{Pi_V(u o (u o v) + (u o u) o v)}: True
+compact  (2,1) == 0: True
+(2,1) coefficient is linear in (alpha, beta, gamma) at (Fraction(2, 3), Fraction(5, 7), Fraction(3, 11)) : True
+Gamma_c - Gamma_jet at (2,1) nonzero: True   at (1,1) zero: True
+Gamma_c - Gamma_jet at (2,2) nonzero: True
+PASS  Delta_(2,1) = (u o (u o v) + (u o u) o v)/4
+PASS  Delta_(1,2) = (v o (u o v) + (v o v) o u)/4
+PASS  U = (M M^*)^{-1/2} M, unitary, fixes e
+PASS  xi has no (2,1) or (1,2) term
+PASS  jet edge has no (2,1) or (1,2) term and agrees at (1,1)
+PASS  Gamma_c (2,1) = alpha T(u o u, v)/6 I + (beta/2) L_{Pi_V(u o (u o v) + (u o u) o v)}
+PASS  Gamma_c - Gamma_jet nonzero at (2,1)
+==============================================================================
+u = diag(1,-1,0), v = real off-diagonal entry a = 1
+Delta: pure s^a and t^b coefficients vanish: True
+Delta_(1,1) == u o v: True
+Delta_(2,1) == (u o (u o v) + (u o u) o v)/4: True
+Delta_(1,2) == (v o (u o v) + (v o v) o u)/4: True
+a_(2,1) == T(u o u, v)/6 == d_N(u,u,v)/2: True   value 0
+x_(2,1) == Pi_V Delta_(2,1), nonzero: True True
+U == (M M^*)^{-1/2} M through the truncation: True
+U^* U == I through the truncation: True
+U e == e: True
+xi_(1,1) == [L_u, L_v]/2: True
+xi_(2,1) == 0, xi_(1,2) == 0: True True
+xi has no pure terms: True
+unit dilation factor: (1,1) agrees with jet edge: True;  jet edge (2,1),(1,2) zero: True;  Gamma_c (2,1) zero: True, (1,2) zero: False
+unit shape    factor: (1,1) agrees with jet edge: True;  jet edge (2,1),(1,2) zero: True;  Gamma_c (2,1) zero: False, (1,2) zero: False
+unit compact  factor: (1,1) agrees with jet edge: True;  jet edge (2,1),(1,2) zero: True;  Gamma_c (2,1) zero: True, (1,2) zero: True
+dilation (2,1) == T(u o u, v)/6 * I: True
+shape    (2,1) == 2 L_{x_(2,1)} == (1/2) L_{Pi_V(u o (u o v) + (u o u) o v)}: True
+compact  (2,1) == 0: True
+(2,1) coefficient is linear in (alpha, beta, gamma) at (Fraction(2, 3), Fraction(5, 7), Fraction(3, 11)) : True
+Gamma_c - Gamma_jet at (2,1) nonzero: True   at (1,1) zero: True
+Gamma_c - Gamma_jet at (2,2) nonzero: True
+PASS  Delta_(2,1) = (u o (u o v) + (u o u) o v)/4
+PASS  Delta_(1,2) = (v o (u o v) + (v o v) o u)/4
+PASS  U = (M M^*)^{-1/2} M, unitary, fixes e
+PASS  xi has no (2,1) or (1,2) term
+PASS  jet edge has no (2,1) or (1,2) term and agrees at (1,1)
+PASS  Gamma_c (2,1) = alpha T(u o u, v)/6 I + (beta/2) L_{Pi_V(u o (u o v) + (u o u) o v)}
+PASS  Gamma_c - Gamma_jet nonzero at (2,1)

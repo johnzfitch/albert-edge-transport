@@ -1,0 +1,15 @@
+CPU: AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD
+Python 3.14.6, numpy 2.5.0, scipy 1.18.0, BLAS scipy-openblas, threads pinned to 1
+operation                          scaling                             seconds   relative
+outer product x (x) y              d^2                                1.70e-06        2.3
+carrier action Mv                  d^2                                7.23e-07        1.0
+Jordan product x o y               d^3 (dense structure tensor)       1.20e-05       16.6
+operator product MM                d^3                                1.25e-06        1.7
+quadratic representation P(x)      d^3                                2.28e-05       31.6
+Jordan spectral decomposition      d^3 (eigh of L_x)                  6.32e-05       87.4
+Jordan square root                 d^3 (eigh of L_x)                  3.65e-05       50.4
+polar factor U(q,K)                d^3                                2.53e-04      349.9
+matrix exponential                 d^3                                1.87e-05       25.9
+matrix logarithm                   d^3                                1.01e-03     1394.6
+dense pair projector Pi_R theta    (d-1)^4                            4.46e-05       61.7
+structured cross contraction       d^3 (one Jordan product)           1.38e-05       19.0

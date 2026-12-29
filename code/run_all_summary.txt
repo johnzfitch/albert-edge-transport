@@ -1,0 +1,17 @@
+battery.py                 exit 0     4.3 s  PASS   6  FAIL 0
+returns.py                 exit 0    17.1 s  PASS  13  FAIL 0
+compiler.py                exit 0     3.2 s  PASS  15  FAIL 0
+exact_rows.py              exit 0    14.6 s  PASS 143  FAIL 0
+quartic_compact_term.py    exit 0     0.0 s  PASS   0  FAIL 0
+edge_bidegree.py           exit 0    12.3 s  PASS  14  FAIL 0
+p1checks.py                exit 0     5.7 s  PASS   8  FAIL 0
+p1checks_gaps.py           exit 0     0.8 s  PASS   0  FAIL 0
+regression_checks.py       exit 0     0.7 s  PASS   0  FAIL 0
+polar_rows.py              exit 0    15.7 s  PASS   0  FAIL 0
+block_rows.py              exit 0     4.8 s  PASS   0  FAIL 0
+albert_roleleading.py      exit 0     0.4 s  PASS   1  FAIL 0
+leftonly_rolecomplete.py   exit 0     0.3 s  PASS   1  FAIL 0
+cost_timing.py             exit 0     7.4 s  PASS   0  FAIL 0
+fig_plates.py              exit 0     8.3 s  PASS   0  FAIL 0
+fig_closure.py             exit 0     5.0 s  PASS   0  FAIL 0
+exit 0

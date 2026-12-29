@@ -1,0 +1,4 @@
+building closure
+lualatex: major issue: So far, you have not checked for MiKTeX updates.
+FIG. 7  ||d T|_ker d|| / ||T||: full polar 0.305, compact only 0.099, frame-fixing 0.0e+00
+done

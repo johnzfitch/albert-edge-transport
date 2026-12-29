@@ -1,0 +1,34 @@
+{
+  "title": "Exactly three channels generate F₄-equivariant pair transport, and invariant scores cannot see its rotation: An attention layer on the Albert algebra",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>In ordinary attention a query and a key produce a number, and this number scales the value. The only operators on the value that depend on the pair are attention-gated mixtures of fixed head maps. We build an attention layer in which each edge also carries a typed operator. It takes the value from the sender’s frame into the receiver’s. The values live in the traceless Albert module V = H<sub>3</sub>(𝕆)<sup>∘</sup> ≅ <strong>26</strong>, the 26-dimensional space of Hermitian 3 × 3 matrices of trace zero over the octonions, on which the exceptional group F<sub>4</sub> acts.</p><p>The tensor square V ⊗ V ≅ <strong>1</strong> ⊕ <strong>26</strong> ⊕ <strong>52</strong> ⊕ <strong>273</strong> ⊕ <strong>324</strong> is multiplicity-free, so each of its five pieces gives one way for a pair to act on a third vector. Exactly the <strong>1</strong>, <strong>26</strong> and <strong>52</strong> channels lift to the structure algebra, where they generate dilation, Jordan shape and automorphism transport. The channels <strong>273</strong> and <strong>324</strong> are value-only. For positive states the pair product in the structure group factors into a scale, a shape and a compact automorphism 𝒰. The mixed second jets of its endpoint P(q<sup>1/2</sup>)K and of log 𝒰 are, up to explicit constants, the three transport-capable channels. Scalar scores that are invariant under F<sub>4</sub> see only the conjugacy class of 𝒰. Scores that are not F<sub>4</sub>-invariant, ordinary query–key logits among them, are outside that statement. These results are proved in the companion paper and stated here.</p><p>Now take a token graph on which every token is routed to itself and one token is routed as a source to every receiver. For invertible edge maps, the role-complete triangles through that token are flat if and only if the layer is ordinary attention with the same weights after independent query and key gauges, that is, changes of coordinates. A context operator inserted on the left alone creates single-fiber triangle curvature, and conjugation by vertex gauges does not.</p><p>On these results we build a frame-conditioned block. It has an edge operator whose mixed second jet, compressed to V, realizes every element of the five-channel bank; one polar context gauge per receiver; a gated defect closure, whose certificate survives a later map exactly when that map intertwines the defect interface; and a triangle-curvature branch. With all gates at zero the block is scaled dot-product attention. We give the compiled primitives, the cost, a battery of exact null tests with deliberate failure controls, and a minimal profile that needs one polar factor per receiver and no edge operators. The classification covers only the homogeneous trilinear sector, and we make no performance claim.</p><p>This record has the paper (PDF and LaTeX source) with its code and stored outputs. Lean 4 proofs of results of the paper are in the repository <a href=\"https://github.com/johnzfitch/lean-proofs\">lean-proofs</a>. The paper is licensed CC BY 4.0; the code is MIT-licensed, as stated in the LICENSE file.</p>",
+  "creators": [
+    {
+      "name": "Fitch, John Zachary",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0007-7953-1531"
+    }
+  ],
+  "version": "v1.0.0",
+  "publication_date": "2026-12-28",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "attention",
+    "Albert algebra",
+    "F4",
+    "equivariant neural networks",
+    "octonions",
+    "gauge",
+    "transport"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/johnzfitch/lean-proofs",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

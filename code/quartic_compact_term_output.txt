@@ -1,0 +1,5 @@
+Pi has even-degree terms through degree 5: False
+K has odd-degree terms through degree 5:   False
+K2 == C/2: True
+K4 == -(1/24)([X,[X,C]] + 3[Y,[X,C]] + [Y,[Y,C]]): True
+K4 = {'XYYY': Fraction(-1, 24), 'XXYY': Fraction(1, 8), 'XXXY': Fraction(-1, 24), 'YXYY': Fraction(1, 8), 'YXXX': Fraction(1, 24), 'YYXY': Fraction(-1, 8), 'YYXX': Fraction(-1, 8), 'XYXY': Fraction(-1, 4), 'XYXX': Fraction(-1, 8), 'YXYX': Fraction(1, 4), 'XXYX': Fraction(1, 8), 'YYYX': Fraction(1, 24)}

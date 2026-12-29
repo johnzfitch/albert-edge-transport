@@ -1,0 +1,97 @@
+library: dim Der(J) = 52 (gap 6.2e+14); frame-fixing so(8) = 28 (gap 7.6e+14)
+library: max |f(L_x)e - albert_num f(x)| / |f(x)| for exp, sqrt, log at a rand_pos(3,1) draw: 2.3e-16
+
+== prop:closure  (exact, fractions.Fraction) ==  (t = 0.2 s)
+prop:closure  reference Peirce d = Pi^{1/2}_{e1} (D = J_12 + J_31, dim 16): max|dQ - I| = 0; max|d y - sigma| = 0; max|(Q sigma + Pi^ker p) - (p + Q(sigma - d p))| = 0; max|y - p| at sigma = d p: 0; rank over Q of (sigma,p) -> y = 27 of 27
+prop:closure  reference Peirce d = Pi^{1/2}_{e1} (D = J_12 + J_31, dim 16) gauged by P(x), d_G = d P(x)^{-1}, Q_G = P(x) Q: max|dQ - I| = 0; max|d y - sigma| = 0; max|(Q sigma + Pi^ker p) - (p + Q(sigma - d p))| = 0; max|y - p| at sigma = d p: 0; rank over Q of (sigma,p) -> y = 27 of 27
+prop:closure  strict d = pi_Eoff (D = Eoff, dim 24): max|dQ - I| = 0; max|d y - sigma| = 0; max|(Q sigma + Pi^ker p) - (p + Q(sigma - d p))| = 0; max|y - p| at sigma = d p: 0; rank over Q of (sigma,p) -> y = 27 of 27
+prop:closure  strict d = pi_Eoff (D = Eoff, dim 24) gauged by P(x), d_G = d P(x)^{-1}, Q_G = P(x) Q: max|dQ - I| = 0; max|d y - sigma| = 0; max|(Q sigma + Pi^ker p) - (p + Q(sigma - d p))| = 0; max|y - p| at sigma = d p: 0; rank over Q of (sigma,p) -> y = 27 of 27
+
+== prop:order ==  (t = 3.4 s)
+prop:order  fixed-interface break, fig_closure pair (seed 20260809, rand_pos(3,1) x2), T = full polar P(S~^{1/2})U: ||dT - d||_2/||d||_2 = 0.8824;  ||dT - d||_F/||d||_F = 0.5199
+prop:order  fixed-interface break, fig_closure pair (seed 20260809, rand_pos(3,1) x2), T = compact factor U: ||dT - d||_2/||d||_2 = 0.1518;  ||dT - d||_F/||d||_F = 0.0864
+prop:order  fixed-interface break, fig_closure pair (seed 20260809, rand_pos(3,1) x2), T = dilated full polar e^delta P(S~^{1/2})U = A(q,K): ||dT - d||_2/||d||_2 = 11.2;  ||dT - d||_F/||d||_F = 7.79
+prop:order  covariant form, 5 interface-stabilizing T = P(diag) g, g = random Spin(8): ||d T|_ker d||/||T|| = 6.1e-17; ||d T - R d||/||d T|| = 9.5e-17; ||d(T y) - R sigma||/||R sigma|| (y closed at sigma) = 1.5e-16
+
+== blem:cochain ==  (t = 3.4 s)
+blem:cochain  invertible (Gaussian 27x27) edge maps, ranks [27], 4 vertices, all 24 ordered triples: max ||rho - F u_k||/||F u_k|| = 4.0e-16  (max ||F|| = 7.76)
+blem:cochain  singular (rank 20) edge maps, ranks [20], 4 vertices, all 24 ordered triples: max ||rho - F u_k||/||F u_k|| = 4.8e-16  (max ||F|| = 6.43)
+blem:cochain  factorable T = C_i C_j^{-1} (C_i structure-group): max ||F||/||T_ik|| = 6.7e-16; max ||rho||/||u_k|| = 1.3e-15
+
+== prop:gaugereduction ==  (t = 3.4 s)
+prop:gaugereduction  complete directed graph, 5 vertices, E = C_i C_j^{-1} with C_i structure-group: reciprocity residual 4.6e-15; max ||F||/||E_ik|| = 7.2e-16
+prop:gaugereduction  C_i rebuilt from path products (root 0, path 0->1->...->4): max ||E_ij - C_i C_j^{-1}||/||E_ij|| = 1.0e-15; scalar-attention identity after the gauge change, max rel. residual = 8.3e-16
+
+== blem:vertexgauge  (canonical block: jet edge x O-hat, r = I, G_i from (q_i, K_i)) ==  (t = 3.4 s)
+blem:vertexgauge  4 tokens, c = (0.8, -0.6, 1.1), gamma_perp = (0.5, -0.7), gates (g_delta,g_s,g_u) = (0.7, 0.8, 0.9), 24 ordered triples: min ||F^B||/||B_ik|| = 0.123 (B is curved)
+blem:vertexgauge  max ||F^E - G_i F^B G_k^{-1}||/||F^E|| = 5.1e-15; max ||H^E - G_i H^B G_i^{-1}||/||H^E|| = 1.1e-15; max rel |tr (H^E)^m - tr (H^B)^m|, m<=3: 1.0e-15
+blem:vertexgauge  flat stays flat: flat B = C_i C_j^{-1}: max ||F^B||/||B_ik|| = 6.5e-16; after the same G_i: max ||F^E||/||E_ik|| = 1.0e-15
+
+== prop:leftonly  (FIG. 8 recomputed with fig_plates.fig_gauge's seed and code path) ==  (t = 3.5 s)
+prop:leftonly  left-only ||F||/||B_ik|| over context strength in (0,1]: min 0.00929, at strength 1: 0.418, max 0.418; at strength 0: 3.4e-16
+prop:leftonly  vertex gauge on the same family: max ||F||/||B_ik|| = 1.1e-15; factorization F = G_i B_ij (I - G_j) B_jk, max rel. residual = 6.6e-14
+
+== blem:interface ==  (t = 3.6 s)
+blem:interface  4 tokens, G_i = context gauges of the block (gates (0.7, 0.8, 0.9)), B_{i<-j} = P(diag) g, g random Spin(8): max ||d_i Q_i - I|| = 1.1e-15; max rel ||(I - Q_i d_i) - G_i Pi0 G_i^{-1}|| = 4.0e-16
+blem:interface  hypothesis max ||d0 B - R d0||/||d0 B|| = 1.8e-16; conclusion max ||d_i E_{i<-j} - R_{i<-j} d_j||/||R d_j|| = 4.4e-16
+blem:interface  (extra, cor:certtransport) max rel residual of d_i p_i = sigma_bar_i and Q_i sigma_bar_i + Pi^ker_i p_i = p_i: 5.5e-16
+blem:interface  (extra, control) canonical jet edge B_{0<-1}: ||d0 B|_ker d0||/||B|| = 0.152 (nonzero: the hypothesis fails and no R exists, lem:factor)
+
+== cor:nottorsion ==  (t = 3.6 s)
+cor:nottorsion  edges = three random F_4 elements (paper's sampler); dim Fix(H) = 3 (threshold 1e-8, gap 3.7e+14); |H e - e| = 7.1e-16
+cor:nottorsion  u_k = T_ik^{-1} f, f unit traceless in Fix(H), ||u_k|| = 1: ||rho|| = 1.2e-15; ||H - I||_F = 2.777, ||H - I||_2 = 1.002; ||F||_F = 2.777; ||F w|| at a random unit w = 0.607
+
+== prop:degen ==  (t = 3.6 s)
+prop:degen  flat T = C_i C_j^{-1}, 24 triples: max ||rho^sigma - (F sigma_k - sigma_ij)||/||rho^sigma|| = 4.4e-16; max ||rho^sigma + sigma_ij||/||sigma_ij|| = 7.2e-16
+prop:degen  curved T (independent structure-group edges), 24 triples: max ||rho^sigma - (F sigma_k - sigma_ij)||/||rho^sigma|| = 3.9e-16; max ||rho^sigma + sigma_ij||/||sigma_ij|| = 1.38
+
+== prop:moment2 ==  (t = 3.6 s)
+prop:moment2  (sanity) Pi_52 = beta*beta/9: tr = 52.000000, ||Pi^2 - Pi|| = 1.8e-15; Pi_273 = Pi_Lambda2 - Pi_52: tr = 273.000000, ||Pi^2 - Pi|| = 2.3e-15
+prop:moment2  5 draws, M = sum_j alpha_j kappa_j (x) kappa_j (6 sources, kappa_j = Pi_V rand_pos): max ||Pi_52 M||/||M|| = 1.9e-17; max ||Pi_273 M||/||M|| = 4.6e-17
+prop:moment2  (control) ordered moment sum_j alpha_j kappa_1 (x) kappa_j: ||Pi_52||/||.|| = 0.204, ||Pi_273||/||.|| = 0.675
+
+== prop:effects ==  (t = 3.6 s)
+prop:effects  5 receivers x 5 sources, rand_pos(3,1): max ||E_j - U Ehat_j||/||E_j|| = 5.2e-15; max ||sum E_j - e||/||e|| = 2.3e-15; moment output max rel = 5.6e-16
+
+== thm:gammac ==  (t = 3.6 s)
+thm:gammac  5 draws (q, k rand_pos(3,1), c standard normal): max ||Gamma_c(e,k) - I||_F, ||Gamma_c(q,e) - I||_F = 1.9e-14
+thm:gammac  (extra) equivariance ||Gamma(gq,gk) - g Gamma g^{-1}||/||Gamma|| = 4.4e-15 (g random F_4); exchange: |a(q,k)-a(k,q)| = 0.0e+00, ||x(q,k)-x(k,q)|| = 1.4e-15, ||xi(k,q)+xi(q,k)||/||xi|| = 6.1e-14
+
+== thm:composite ==  (t = 3.6 s)
+thm:composite  trial 0, h = 1e-3: recovered [-0.5196955  0.6507078 -0.3575386 -1.2123121 -1.2867931] vs predicted [-0.5196954  0.6507077 -0.3575386 -1.2123121 -1.2867931]; max |coef - pred|/max|pred| = 6.9e-08; fit residual (outside the five-channel span) = 2.3e-09
+thm:composite  trial 0, Richardson(2e-3, 1e-3): recovered [-0.5196954  0.6507077 -0.3575386 -1.2123121 -1.2867931] vs predicted [-0.5196954  0.6507077 -0.3575386 -1.2123121 -1.2867931]; max |coef - pred|/max|pred| = 4.8e-09; fit residual (outside the five-channel span) = 1.6e-09
+thm:composite  trial 1, h = 1e-3: recovered [ 4.0723957e-01  1.3725879e+00  4.8094441e-01 -4.4662303e-01
+  9.7694974e-04] vs predicted [ 4.0723944e-01  1.3725878e+00  4.8094444e-01 -4.4662303e-01
+  9.7694987e-04]; max |coef - pred|/max|pred| = 1.1e-07; fit residual (outside the five-channel span) = 1.4e-08
+thm:composite  trial 1, Richardson(2e-3, 1e-3): recovered [ 4.0723952e-01  1.3725878e+00  4.8094444e-01 -4.4662303e-01
+  9.7694969e-04] vs predicted [ 4.0723944e-01  1.3725878e+00  4.8094444e-01 -4.4662303e-01
+  9.7694987e-04]; max |coef - pred|/max|pred| = 6.0e-08; fit residual (outside the five-channel span) = 4.3e-09
+thm:composite  trial 2, h = 1e-3: recovered [-0.2677632 -1.2406969 -0.906768   0.7463222  0.4921721] vs predicted [-0.2677632 -1.2406968 -0.906768   0.7463222  0.4921721]; max |coef - pred|/max|pred| = 1.1e-07; fit residual (outside the five-channel span) = 1.1e-08
+thm:composite  trial 2, Richardson(2e-3, 1e-3): recovered [-0.2677631 -1.2406968 -0.906768   0.7463222  0.4921721] vs predicted [-0.2677632 -1.2406968 -0.906768   0.7463222  0.4921721]; max |coef - pred|/max|pred| = 5.1e-08; fit residual (outside the five-channel span) = 4.7e-09
+thm:composite  over 3 trials: max coefficient error 1.1e-07 (h = 1e-3), 6.0e-08 (Richardson); max fit residual 1.4e-08
+
+== prop:shortcuts (1) Gibbs chart determinant ==  (t = 3.8 s)
+prop:shortcuts(1)  lambda = [ 0.948  0.217 -1.143]: det(D Gamma_J|_V) by central FD (h = 1e-5) = 7.133307e-16, formula = 7.133307e-16, rel. diff = 1.4e-10
+prop:shortcuts(1)  lambda = [ 1.424  0.035 -0.658]: det(D Gamma_J|_V) by central FD (h = 1e-5) = 1.357047e-16, formula = 1.357047e-16, rel. diff = 1.1e-10
+prop:shortcuts(1)  lambda = [2.415 1.    0.339]: det(D Gamma_J|_V) by central FD (h = 1e-5) = 1.273735e-16, formula = 1.273735e-16, rel. diff = 8.1e-11
+prop:shortcuts(1)  max rel. diff over 3 draws = 1.4e-10
+
+== prop:shortcuts (2) polar derivative at q = e; lem:cicj negative control ==  (t = 3.8 s)
+prop:shortcuts(2)  standard frame, kappa = [0.589 2.091 1.43 ]: ||D_fd - pred(c_i)||/||D_fd|| = 7.6e-10;  lem:cicj control ||D_fd - pred(c_j)||/||D_fd|| = 2.000000
+prop:shortcuts(2)  rotated frame g = random F_4, kappa = [1.714 0.266 1.531]: ||D_fd - pred(c_i)||/||D_fd|| = 8.1e-10;  lem:cicj control ||D_fd - pred(c_j)||/||D_fd|| = 2.000000
+prop:shortcuts(2)  rotated frame g = random F_4, kappa = [3.904 1.751 0.591]: ||D_fd - pred(c_i)||/||D_fd|| = 7.5e-10;  lem:cicj control ||D_fd - pred(c_j)||/||D_fd|| = 2.000000
+prop:shortcuts(2)  polar derivative at q = e, c_i convention, max rel. residual over 3 frames = 8.1e-10
+lem:cicj  negative control, c_j convention: relative residuals [2.0, 2.0, 2.0] (min 2.000000, max 2.000000)
+lem:cicj  (exact row) max |entry| of [L_z, L_{c_k}] over the 24 basis z of J_12, J_13, J_23, over Q: 0
+
+== prop:shortcuts (3) rank-two exchange; D a derivation ==  (t = 4.4 s)
+prop:shortcuts(3)  3 frames x 3 edges, t in {0.3, 1.1, pi/2, 2.7}: max ||e^{tD}c_i - formula||, ||e^{tD}c_j - formula|| = 4.0e-15; derivation residual max ||D(xoy) - Dx o y - x o Dy||/(||D|| ||x|| ||y||) = 3.5e-17; max ||D s||, ||D c_k|| = 5.3e-16
+
+== prop:shortcuts(2) attainable ranks: finite-difference Jacobian of q -> U(q,K) at q = e ==  (t = 4.4 s)
+prop:shortcuts(2)  kappa = (1.7,1.7,1.7), K = 1.7 e: FD rank = 0 at threshold 1e-6 x sigma_1(rank-24 case); sigma_1 = 1.570e-10, sigma_r = nan, sigma_{r+1} = 1.570e-10, gap n/a; formula rank 0; ||J_fd - J_formula||/||J_fd|| = n/a (J_fd = 4.8e-10 absolute)
+prop:shortcuts(2)  kappa = (2.3,2.3,0.7): FD rank = 16 at threshold 1e-6 x sigma_1(rank-24 case); sigma_1 = 5.004e-01, sigma_r = 5.004e-01, sigma_{r+1} = 5.631e-11, gap 10^9.9; formula rank 16; ||J_fd - J_formula||/||J_fd|| = 6.3e-11
+prop:shortcuts(2)  kappa = (0.4,1.9,1.9): FD rank = 16 at threshold 1e-6 x sigma_1(rank-24 case); sigma_1 = 6.425e-01, sigma_r = 6.425e-01, sigma_{r+1} = 7.765e-11, gap 10^9.9; formula rank 16; ||J_fd - J_formula||/||J_fd|| = 5.8e-11
+prop:shortcuts(2)  kappa = (2.3,0.7,2.3), rotated frame: FD rank = 16 at threshold 1e-6 x sigma_1(rank-24 case); sigma_1 = 5.004e-01, sigma_r = 5.004e-01, sigma_{r+1} = 1.853e-09, gap 10^8.4; formula rank 16; ||J_fd - J_formula||/||J_fd|| = 1.4e-09
+prop:shortcuts(2)  kappa = (2.3,0.7,1.4) [24: cross-check of p1checks]: FD rank = 24 at threshold 1e-6 x sigma_1(rank-24 case); sigma_1 = 5.004e-01, sigma_r = 2.139e-01, sigma_{r+1} = 9.944e-11, gap 10^9.3; formula rank 24; ||J_fd - J_formula||/||J_fd|| = 1.2e-10
+
+runtime 4.5 s

@@ -1,0 +1,15 @@
+building separation
+lualatex: major issue: So far, you have not checked for MiKTeX updates.
+FIG. 5  |xi q| = 0.0e+00
+FIG. 5  max relative drift of the ten pair words of thm:gauge along the path: 8.7e-15
+FIG. 5  max drift of tr U^k (k <= 3) along the path:     5.0e-13
+FIG. 5  rank of U1 - U2 for t > 0: [24]  threshold 1e-09 relative, smallest gap 10^12.0
+FIG. 5  dim Fix(U2^-1 U1) at t = 3: 3; contains e: 7.6e-14; closed under the Jordan product: 6.1e-14; associative: 4.6e-14
+FIG. 5  relative payload separation at t = 3: median 0.313, largest singular value 0.662
+building gauge
+building boundary
+FIG. 9  path q = diag(1, 1.3, eps); K = rand_pos(eta=3, sigma=1), so log det K = eta: 3.0000
+FIG. 9  max |delta - closed form| = 2.9e-12
+FIG. 9  max |cond * eps / 1.3 - 1| = 4.4e-16
+FIG. 9  |Log U| from 0.797 to 1.479
+done
