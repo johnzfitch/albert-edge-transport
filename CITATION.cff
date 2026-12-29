@@ -10,6 +10,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-7953-1531"
 version: 1.0.0
 date-released: 2026-12-28
+doi: 10.5281/zenodo.25740806
 repository-code: "https://github.com/johnzfitch/albert-edge-transport"
 license:
   - CC-BY-4.0
@@ -24,6 +25,7 @@ keywords:
   - "transport"
 preferred-citation:
   type: article
+  doi: 10.5281/zenodo.25740806
   title: "Exactly three channels generate F₄-equivariant pair transport, and invariant scores cannot see its rotation: An attention layer on the Albert algebra"
   authors:
     - family-names: Fitch
